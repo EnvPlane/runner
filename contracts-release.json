@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
-  "version": "v0.1.124",
-  "sourceCommit": "bec0dbfaa6c826714a51a27997f3d43a58f5e3ff",
-  "moduleSum": "h1:otNnB1i8w+JwLbXy4fuwTN4RNz2BCxiyqFiVr7NLMe0=",
-  "goModSum": "h1:e6X8+NOQ+6cUsklorbRRqn1iD1alWTfKw2S9LRFWayw=",
-  "openapiSha256": "3a74d7a9df6a479744bcac72f1ee97df596011aca830a7e3137ad67c24b219ac"
+  "version": "v0.1.125",
+  "sourceCommit": "e7006064f99c316e9f8598527e623233a3bf98f0",
+  "moduleSum": "h1:y+lXyl5imh7uXXXsbUSPWWKWWkV9/wjGNm8K+CttXas=",
+  "goModSum": "h1:QR25gFjs7VFDwz51CIlf+6F9kKP03+6jKJNHGm66WVc=",
+  "openapiSha256": "38093218f9ceb27343547fbb15fdf6f6f04be87f4e758a87f186e35f65fbc896"
 }
